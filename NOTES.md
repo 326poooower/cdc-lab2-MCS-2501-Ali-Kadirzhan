@@ -5,8 +5,8 @@ Team: Ali Kadirzhan, Sanzhar Nurseit
 **How to run my image:**
 Pull the published image from GHCR (replacing `<SHA>` with the latest commit SHA on `main`) and start the three-node cluster with `compose.yml`:
 
-    docker pull ghcr.io/326poooower/cdc-lab2-mcs-2501-ali-kadirzhan:<SHA>
-    IMAGE=ghcr.io/326poooower/cdc-lab2-mcs-2501-ali-kadirzhan:<SHA> docker compose up
+    docker pull ghcr.io/326poooower/cdc-lab2-mcs-2501-ali-kadirzhan---sanzhar-nurseit:<SHA>
+    IMAGE=ghcr.io/326poooower/cdc-lab2-mcs-2501-ali-kadirzhan---sanzhar-nurseit:<SHA> docker compose up
 
 Each container exposes port `8000` (mapped to `8001`, `8002`, and `8003` on `127.0.0.1`) and reads `NODE_ID` and `PEERS` from the environment.
 
