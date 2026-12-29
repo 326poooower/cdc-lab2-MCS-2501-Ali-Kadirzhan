@@ -240,7 +240,7 @@ class NodeState:
             self.kv_seen_ops.add(op_id)
             self._apply_kv_version_locked(payload["key"], payload["value"], payload["vc"])
 
-    # --- Chandy-Lamport Snapshot (Part 6) ---
+    # --- Chandy-Lamport Snapshot (Part 6: balances + in-flight transfers) ---
     def get_balance(self):
         with self.lock:
             return {"balance": self.balance}
